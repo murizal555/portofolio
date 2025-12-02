@@ -1,0 +1,43 @@
+.body{
+    background-color: aqua;
+}
+h1 {
+    color: navy;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+    text-decoration: underline;
+}
+img{
+    width: 100px;
+    height: 100px;
+    border-radius: 80%,80%,80%,80%;
+    display: block;
+    margin-left: 300px;
+    margin-right: auto;
+}
+.jenjang {  
+    font-size: 18px;
+    color: #444444;
+    margin: 20px;
+    padding: 10px;
+}
+.kontak {
+    font-size: 18px;
+    color: #444444;
+    margin: 20px;
+    padding: 10px;
+}
+p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #333333;
+    margin: 20px;
+    flex-wrap: wrap;
+}
+li {
+    list-style-type: square;
+    margin: 20px;
+    padding: 4px;
+    list-style: none;
+}
